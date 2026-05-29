@@ -1,0 +1,129 @@
+/* =============================================
+   Atrativos Turísticos - São Paulo
+   Estilos principais do site
+   Desenvolvido com auxílio da IA Claude (Anthropic - claude.ai)
+   ============================================= */
+
+/* ===== VARIÁVEIS DE COR ===== */
+:root {
+  --cor-principal: #1a1a2e;
+  --cor-secundaria: #16213e;
+  --cor-destaque: #e94560;
+  --cor-dourado: #f5a623;
+}
+
+/* ===== RESET E BASE ===== */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--cor-principal);
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 60px 20px 40px;
+  text-align: center;
+  border-bottom: 4px solid var(--cor-destaque);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  letter-spacing: 4px;
+  color: #ffffff;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+header h1 span {
+  color: var(--cor-destaque);
+}
+
+header p {
+  font-size: 1rem;
+  color: #aaa;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/* ===== TÍTULO DA SEÇÃO ===== */
+.secao-titulo {
+  text-align: center;
+  padding: 40px 20px 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--cor-dourado);
+  letter-spacing: 2px;
+  border-bottom: 1px solid #333;
+  margin-bottom: 30px;
+}
+
+/* ===== CARDS DOS ATRATIVOS ===== */
+.card-atrativo {
+  background-color: var(--cor-secundaria);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a2a4a;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-atrativo img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== CORPO DO CARD ===== */
+.card-corpo {
+  padding: 18px;
+  flex: 1;
+}
+
+.card-corpo h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: var(--cor-destaque);
+  margin: 0 0 10px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+}
+
+.card-corpo p {
+  font-size: 0.88rem;
+  color: #bbb;
+  line-height: 1.6;
+  margin: 8px 0;
+  text-align: center;
+}
+
+/* ===== REFERÊNCIA DA FOTO ===== */
+.referencia {
+  font-size: 0.72rem;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+  background-color: #0d0d1a;
+  text-align: center;
+  padding: 30px 20px;
+  color: #555;
+  font-size: 0.8rem;
+  border-top: 3px solid var(--cor-destaque);
+  margin-top: 20px;
+}
+
+footer span {
+  color: var(--cor-destaque);
+}
